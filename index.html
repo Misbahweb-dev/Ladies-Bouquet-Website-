@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rosé Boutique | Ladies Fashion</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Gloock&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">Rosé Boutique</a>
+  <button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#about">About Us</a><a href="#products">Products</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<div class="awning"></div>
+
+<main>
+<section id="home" class="hero">
+  <div>
+    <h1>Dressed for every celebration</h1>
+    <p>Sarees, suits, dresses and accessories, chosen with care for the women of our town.</p>
+    <a class="btn" href="#products">Shop the collection</a>
+    <a class="btn outline wa" data-msg="Hello! I would like to know about your new arrivals.">Chat on WhatsApp</a>
+  </div>
+  <div class="arch" aria-hidden="true">👗</div>
+</section>
+
+<section id="about">
+  <h2>About us</h2>
+  <p>Rosé Boutique is a small ladies’ boutique where you get honest advice, a comfortable trial room and alterations that fit. We bring fresh designs every season, from daily wear to wedding outfits.</p>
+  <ul class="perks"><li>Quality fabrics</li><li>Custom stitching</li><li>Fair prices</li></ul>
+</section>
+
+<section id="products" class="tint">
+  <h2>Our products</h2>
+  <div class="filters">
+    <button class="active" data-filter="all">All</button>
+    <button data-filter="ethnic">Ethnic</button>
+    <button data-filter="western">Western</button>
+    <button data-filter="extras">Accessories</button>
+  </div>
+  <div id="grid" class="grid"></div>
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+  <p>Tap a picture to see it larger.</p>
+  <div id="photos" class="grid photos"></div>
+</section>
+
+<section id="contact" class="tint">
+  <h2>Visit or message us</h2>
+  <p>Shop 12, Main Market Road, Your City<br>Phone: <a href="tel:+910000000000">+91 00000 00000</a><br>Open Monday to Saturday, 10 am to 8 pm</p>
+  <form id="form">
+    <label>Your name<input id="name" required></label>
+    <label>Your message<textarea id="message" rows="4" required></textarea></label>
+    <button class="btn">Send on WhatsApp</button>
+  </form>
+</section>
+</main>
+
+<footer>© <span id="year"></span> Rosé Boutique</footer>
+<a class="float wa" data-msg="Hello Rosé Boutique!">WhatsApp us</a>
+<dialog id="viewer"><div id="big"></div><button id="close" class="btn">Close</button></dialog>
+<script src="script.js"></script>
+</body>
+</html>

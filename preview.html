@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rosé Boutique | Ladies Fashion</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Gloock&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#a8345a;--blush:#f6cdd6;--beige:#f1e6d8;--white:#fffdfb;--ink:#3a2229}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Figtree,Arial,sans-serif;background:var(--white);color:var(--ink);line-height:1.6}
+h1,h2,h3,.logo{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.2}
+a{color:var(--rose)}
+header{position:sticky;top:0;z-index:5;background:var(--white);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:14px 6%}
+.logo{font-size:1.5rem;text-decoration:none}
+nav a{margin-left:22px;text-decoration:none;color:var(--ink);font-weight:600}
+#menuBtn{display:none}
+.awning{height:28px;background:radial-gradient(circle at 20px 8px,var(--blush) 19px,transparent 20px) 0 0/40px 28px repeat-x}
+section{padding:64px 6%;text-align:center}
+section p{max-width:600px;margin:0 auto 20px}
+h2{font-size:2rem;margin-bottom:16px}
+.tint{background:var(--beige)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;text-align:left}
+.hero p{margin:18px 0 24px}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);color:var(--rose)}
+.arch{height:420px;max-width:320px;width:100%;margin:auto;border-radius:200px 200px 0 0;background:var(--blush);border:10px double var(--white);outline:2px solid var(--rose);display:grid;place-items:center;font-size:8rem}
+.btn,.filters button,#menuBtn{display:inline-block;font:600 1rem Figtree,Arial,sans-serif;padding:12px 24px;margin:4px;border-radius:40px;border:2px solid var(--rose);background:var(--rose);color:#fff;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.15)}
+.outline,.filters button,#menuBtn{background:transparent;color:var(--rose)}
+.filters{margin-bottom:28px}
+.filters button{padding:8px 18px}
+.filters .active{background:var(--rose);color:#fff}
+.perks{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;list-style:none}
+.perks li{background:var(--beige);padding:10px 20px;border-radius:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;max-width:1000px;margin:auto}
+.card{background:var(--white);border-radius:120px 120px 14px 14px;padding:10px 10px 18px}
+.pic{aspect-ratio:4/5;border-radius:110px 110px 8px 8px;display:grid;place-items:center;font-size:5rem;overflow:hidden}
+.pic img,#big img{width:100%;height:100%;object-fit:cover}
+.card h3{margin:14px 0 4px}
+.card strong{display:block;color:var(--rose);margin-bottom:8px}
+.photos{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+.photos button{border:0;cursor:pointer;aspect-ratio:1;border-radius:14px;font-size:3.5rem;overflow:hidden}
+form{max-width:460px;margin:auto;text-align:left}
+label{display:block;font-weight:600;margin-bottom:14px}
+input,textarea{width:100%;font:inherit;padding:12px;border:1px solid var(--rose);border-radius:10px;background:var(--white)}
+form .btn{width:100%;margin:0}
+footer{text-align:center;padding:30px 20px 90px}
+.float{position:fixed;right:16px;bottom:16px;background:#146c43;color:#fff;padding:14px 20px;border-radius:40px;font-weight:600;text-decoration:none;cursor:pointer;z-index:6}
+.wa{cursor:pointer}
+dialog{margin:auto;border:0;border-radius:18px;padding:16px;width:min(90vw,420px);text-align:center}
+dialog::backdrop{background:rgba(58,34,41,.8)}
+#big{aspect-ratio:1;display:grid;place-items:center;font-size:8rem;border-radius:12px;overflow:hidden;margin-bottom:10px}
+@media(max-width:760px){
+  #menuBtn{display:block;padding:6px 16px}
+  nav{display:none;width:100%}
+  nav.open{display:block}
+  nav a{display:block;margin:0;padding:12px 0}
+  .hero{grid-template-columns:1fr;text-align:center}
+  .arch{height:300px;max-width:240px}
+  section{padding:48px 6%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">Rosé Boutique</a>
+  <button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#about">About Us</a><a href="#products">Products</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<div class="awning"></div>
+
+<main>
+<section id="home" class="hero">
+  <div>
+    <h1>Dressed for every celebration</h1>
+    <p>Sarees, suits, dresses and accessories, chosen with care for the women of our town.</p>
+    <a class="btn" href="#products">Shop the collection</a>
+    <a class="btn outline wa" data-msg="Hello! I would like to know about your new arrivals.">Chat on WhatsApp</a>
+  </div>
+  <div class="arch" aria-hidden="true">👗</div>
+</section>
+
+<section id="about">
+  <h2>About us</h2>
+  <p>Rosé Boutique is a small ladies’ boutique where you get honest advice, a comfortable trial room and alterations that fit. We bring fresh designs every season, from daily wear to wedding outfits.</p>
+  <ul class="perks"><li>Quality fabrics</li><li>Custom stitching</li><li>Fair prices</li></ul>
+</section>
+
+<section id="products" class="tint">
+  <h2>Our products</h2>
+  <div class="filters">
+    <button class="active" data-filter="all">All</button>
+    <button data-filter="ethnic">Ethnic</button>
+    <button data-filter="western">Western</button>
+    <button data-filter="extras">Accessories</button>
+  </div>
+  <div id="grid" class="grid"></div>
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+  <p>Tap a picture to see it larger.</p>
+  <div id="photos" class="grid photos"></div>
+</section>
+
+<section id="contact" class="tint">
+  <h2>Visit or message us</h2>
+  <p>Shop 12, Main Market Road, Your City<br>Phone: <a href="tel:+910000000000">+91 00000 00000</a><br>Open Monday to Saturday, 10 am to 8 pm</p>
+  <form id="form">
+    <label>Your name<input id="name" required></label>
+    <label>Your message<textarea id="message" rows="4" required></textarea></label>
+    <button class="btn">Send on WhatsApp</button>
+  </form>
+</section>
+</main>
+
+<footer>© <span id="year"></span> Rosé Boutique</footer>
+<a class="float wa" data-msg="Hello Rosé Boutique!">WhatsApp us</a>
+<dialog id="viewer"><div id="big"></div><button id="close" class="btn">Close</button></dialog>
+<script>
+// CHANGE THIS: country code + number, digits only
+const WHATSAPP = "910000000000";
+
+// CHANGE THESE: your products. To use a photo, add  image: "photo1.jpg"
+const products = [
+  {name:"Silk Saree", price:"₹2,499", type:"ethnic", icon:"🥻", color:"#f6cdd6"},
+  {name:"Embroidered Kurti", price:"₹999", type:"ethnic", icon:"👚", color:"#f1e6d8"},
+  {name:"Party Dress", price:"₹1,799", type:"western", icon:"👗", color:"#f9dde3"},
+  {name:"Denim Jacket", price:"₹1,499", type:"western", icon:"🧥", color:"#eadbc8"},
+  {name:"Handbag", price:"₹899", type:"extras", icon:"👜", color:"#f6cdd6"},
+  {name:"Jewellery Set", price:"₹699", type:"extras", icon:"📿", color:"#f1e6d8"}
+];
+
+const $ = id => document.getElementById(id);
+const waLink = msg => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+const visual = p => p.image ? `<img src="${p.image}" alt="${p.name}">` : p.icon;
+
+function showProducts(filter){
+  $("grid").innerHTML = products
+    .filter(p => filter === "all" || p.type === filter)
+    .map(p => `<article class="card">
+      <div class="pic" style="background:${p.color}">${visual(p)}</div>
+      <h3>${p.name}</h3><strong>${p.price}</strong>
+      <a class="btn" target="_blank" rel="noopener" href="${waLink(`Hello! I want to order: ${p.name} (${p.price})`)}">Order on WhatsApp</a>
+    </article>`).join("");
+}
+showProducts("all");
+
+document.querySelectorAll(".filters button").forEach(b => b.onclick = () => {
+  document.querySelector(".filters .active").classList.remove("active");
+  b.classList.add("active");
+  showProducts(b.dataset.filter);
+});
+
+products.forEach(p => {
+  const b = document.createElement("button");
+  b.setAttribute("aria-label", p.name);
+  b.style.background = p.color;
+  b.innerHTML = visual(p);
+  b.onclick = () => {
+    $("big").style.background = p.color;
+    $("big").innerHTML = visual(p);
+    $("viewer").showModal();
+  };
+  $("photos").appendChild(b);
+});
+$("close").onclick = () => $("viewer").close();
+
+$("menuBtn").onclick = () => {
+  const open = $("nav").classList.toggle("open");
+  $("menuBtn").setAttribute("aria-expanded", open);
+};
+$("nav").onclick = () => {
+  $("nav").classList.remove("open");
+  $("menuBtn").setAttribute("aria-expanded", false);
+};
+
+document.querySelectorAll(".wa").forEach(a => {
+  a.href = waLink(a.dataset.msg);
+  a.target = "_blank";
+  a.rel = "noopener";
+});
+
+$("form").onsubmit = e => {
+  e.preventDefault();
+  window.open(waLink(`Hello, I am ${$("name").value}. ${$("message").value}`), "_blank");
+};
+
+$("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
